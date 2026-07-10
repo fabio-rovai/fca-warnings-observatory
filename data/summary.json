@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "source": "FCA Warning List (www.fca.org.uk/news/warnings, via public sitemap)",
+    "source_url": "https://www.fca.org.uk/consumers/warning-list-unauthorised-firms",
+    "note": "Each record is a currently-live FCA warning page. Publication dates are read from each page's article:published_time. This is the live set observed on the scrape date, not a historical archive of withdrawn warnings.",
+    "records_total": 18224,
+    "records_dated": 15437
+  },
+  "clone_warnings": 2827,
+  "clone_share_overall": 0.1831,
+  "by_year": {
+    "2000": 4,
+    "2001": 2,
+    "2002": 8,
+    "2003": 43,
+    "2004": 47,
+    "2005": 83,
+    "2006": 75,
+    "2007": 99,
+    "2008": 293,
+    "2009": 240,
+    "2010": 328,
+    "2011": 407,
+    "2012": 407,
+    "2013": 991,
+    "2014": 328,
+    "2015": 228,
+    "2016": 1029,
+    "2017": 276,
+    "2018": 506,
+    "2019": 495,
+    "2020": 600,
+    "2021": 806,
+    "2022": 1616,
+    "2023": 1955,
+    "2024": 1893,
+    "2025": 1903,
+    "2026": 775
+  },
+  "months_covered": 272,
+  "first_month": "2000-01",
+  "last_month": "2026-07"
+}
