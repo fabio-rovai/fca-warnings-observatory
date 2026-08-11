@@ -1,5 +1,7 @@
 # FCA Warning-List Observatory
 
+[![Sponsor](https://img.shields.io/github/sponsors/fabio-rovai?label=Sponsor&logo=GitHub%20Sponsors&logoColor=EA4AAA&color=EA4AAA)](https://github.com/sponsors/fabio-rovai)
+
 The FCA's warning list of unauthorised firms shows only the *current* set, with
 no history. This turns it into an observable time series: every live warning
 page, scraped from the FCA's public sitemap and dated from its own published
@@ -48,3 +50,9 @@ python3 scripts/build_timeseries.py
 Reconstructed from public FCA warning-list pages for research. Not affiliated
 with or endorsed by the FCA. Independent, self-initiated open research by
 [Tesseract Academy](https://gov.tesseract.academy).
+
+---
+
+## Sponsor
+
+If this work is useful to you, you can support its continued development through [GitHub Sponsors](https://github.com/sponsors/fabio-rovai).
